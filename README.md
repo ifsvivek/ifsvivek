@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ifsvivek.in"><img src="assets/banner.webp" alt="Vivek Sharma: I build AI systems and the products around them." width="100%"></a>
+  <a href="https://ifsvivek.in"><img src="assets/banner.webp" alt="Vivek Sharma: I turn ideas into products." width="100%"></a>
 </p>
 
 <p align="center">
