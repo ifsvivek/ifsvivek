@@ -1,82 +1,66 @@
-<div align="center">
+<p align="center">
+  <a href="https://ifsvivek.in"><img src="assets/banner.webp" alt="Vivek Sharma: I build AI systems and the products around them." width="100%"></a>
+</p>
 
-<h1>👋 Hey, I'm Vivek Sharma</h1>
+<p align="center">
+  <a href="https://ifsvivek.in"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ifsvivek/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://twitter.com/ifsvivek"><b>Twitter</b></a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/ifsvivek"><b>Instagram</b></a>
+</p>
 
-<h3><b style="color:#00C8FF">Full-Stack Developer</b> • <b style="color:#9D4BFF">AI Engineer</b> • <b style="color:#FF4D94">Solution Specialist @ CoSol</b></h3>
+## About me
 
-<p><em>Designing AI-driven, production-ready systems that actually work — not just pitch decks.</em></p>
+I'm Vivek, a full-stack developer and AI engineer. I design AI-driven systems and take them all the way to production.
 
-<br/>
+My background is in R&D: I previously worked at ISRO, Alignn Technologies and Samsung PRISM, where I completed three research projects.
 
-<a href="https://ifsvivek.in">
-  <img src="https://img.shields.io/badge/Portfolio-ifsvivek.in-00C8FF?style=for-the-badge&logo=safari&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/ifsvivek/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+**What I focus on:** agentic AI and ML in production, edge computing, Svelte web apps, and cloud cost and performance.
 
-</div>
+## Featured projects
 
----
+### [NOCTURNE](https://nocturne.ifsvivek.in)
 
-## 🧠 About Me
-Engineer with R&D roots — now building scalable, AI-integrated solutions for enterprise systems.  
-Previously worked at ISRO, Alignn Technologies, and Samsung PRISM (completed 3 research projects).  
-Currently a **Solution Specialist at CoSol**, designing and optimizing intelligent enterprise solutions.
+<a href="https://nocturne.ifsvivek.in"><img src="assets/nocturne.webp" alt="NOCTURNE: Your media. Your night." width="640"></a>
 
----
+A native media center written in Rust. It brings local folders and Jellyfin servers together in one library. [Source](https://github.com/ifsvivek/nocturne)
 
-## 🔭 Focus Areas
-- Agentic AI & ML in production  
-- Edge computing & scalable architecture  
-- Svelte-based web apps  
-- Cloud, cost, and performance optimization  
+### [Aether](https://aether.ifsvivek.in)
 
----
+<a href="https://aether.ifsvivek.in"><img src="assets/aether.webp" alt="Aether: Wild Rifts, and a warm little town" width="640"></a>
 
-## ⚙️ Core Stack
-**Frontend:** Svelte, Tailwind  
-**Backend:** Node.js, Python  
-**ML/AI:** PyTorch, TensorFlow, LangChain  
-**Infra:** Docker, Cloudflare, PostgreSQL  
+A low-poly dungeon crawler for Windows and Linux, played alone or with up to four friends. Built with Rust and Bevy, and still in development.
 
----
+### [2048 Lab](https://github.com/ifsvivek/2048-lab)
 
-## 🚀 Featured Projects
-- **Arch Web Desktop** – Browser-based Linux environment  
-- **ImageCDN** – Global image optimization & delivery  
-- **Symbiote** – AI-powered coding assistant  
-- **VQA** – Vision Q&A system  
-- **PEP** – AI-driven learning platform  
+<a href="https://github.com/ifsvivek/2048-lab"><img src="assets/2048-lab.webp" alt="2048 Lab" width="640"></a>
 
----
+A research and benchmarking platform for 2048 AIs, with engines in TypeScript, Rust, Go and Python.
 
-<div align="center">
+### More projects
 
-<b>✨ Building things that run fast, scale smart, and make sense.</b>
+| Project | What it is |
+| --- | --- |
+| [VideoFetch](https://github.com/ifsvivek/VideoFetch) | Video download plugin for Free Download Manager, with support for 1800+ sites |
+| [Arch Web Desktop](https://arch.ifsvivek.in) | An Arch Linux style desktop that runs in the browser |
+| [ImageCDN](https://github.com/ifsvivek/ImageCDN) | Image optimization and delivery |
+| [pycrossy](https://github.com/ifsvivek/pycrossy) | An arcade game in Python with a reinforcement learning framework built from scratch |
+| [Symbiote](https://github.com/ifsvivek/Symbiote) | AI coding assistant |
+| [VQA](https://github.com/ifsvivek/VQA) | Visual question answering |
+| [PEP](https://github.com/ifsvivek/PEP) | Personalized education platform |
 
-</div>
+## Tools I use
 
----
+| Area | Tools |
+| --- | --- |
+| Frontend | Svelte, Tailwind CSS |
+| Backend | Node.js, Python, Rust |
+| AI and ML | PyTorch, TensorFlow, LangChain |
+| Infrastructure | Cloudflare, Docker, PostgreSQL |
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<table>
-<tr>
-<td>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ifsvivek&theme=react&layout=compact&hide_border=true&bg_color=0D1116" />
-</td>
-<td>
-  <img src="https://github-readme-stats.vercel.app/api?username=ifsvivek&theme=react&hide_border=true&bg_color=0D1117&show_icons=true&count_private=true" />
-</td>
-</tr>
-</table>
+## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ifsvivek&theme=react-dark&area=true&hide_border=true&bg_color=0D1117&color=79dafa&line=58a6ff&point=79dafa&area_color=58a6ff" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ifsvivek&theme=react-dark&area=true&hide_border=true&bg_color=0D1117&color=79dafa&line=58a6ff&point=79dafa&area_color=58a6ff" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ifsvivek&theme=react-dark&area=true&hide_border=true&bg_color=0D1117&color=79dafa&line=58a6ff&point=79dafa&area_color=58a6ff">
+  <img alt="Vivek's GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ifsvivek&theme=github-light&area=true&hide_border=true">
 </picture>
-
-</div>
