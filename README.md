@@ -76,7 +76,7 @@ A visual planner for cloud systems and office networks. Draw a design and see wh
     <td width="50%" valign="top">
       <a href="https://ifsvivek.in/work/krila"><img src="assets/krila.webp" alt="Krila" width="100%"></a><br>
       <a href="https://ifsvivek.in/work/krila"><b>Krila</b></a> &nbsp;·&nbsp; <a href="https://ifsvivek.in/work/krila">Details</a><br>
-      A website for a Bangalore property brokerage. Built with a team, not launched yet.
+      Website and full-featured CRM for a Bangalore property brokerage. Built with a team.
     </td>
   </tr>
 </table>
