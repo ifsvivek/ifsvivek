@@ -21,7 +21,7 @@ My background is in R&D: I previously worked at ISRO, Alignn Technologies and Sa
 
 ### [BuildClad](https://buildclad.trone.studio)
 
-<a href="https://buildclad.trone.studio"><img src="assets/buildclad.webp" alt="A cloud plan in BuildClad, with its monthly cost and checks" width="100%"></a>
+<a href="https://buildclad.trone.studio"><img src="assets/buildclad.webp" alt="BuildClad: Break your app before you build it." width="100%"></a>
 
 A visual planner for cloud systems and office networks. Draw a design and see what it costs each month, what would fail and how many users it can carry. [Details](https://ifsvivek.in/work/buildclad)
 
