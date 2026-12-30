@@ -17,27 +17,71 @@ My background is in R&D: I previously worked at ISRO, Alignn Technologies and Sa
 
 **What I focus on:** agentic AI and ML in production, edge computing, Svelte web apps, and cloud cost and performance.
 
+## What I'm building
+
+### [BuildClad](https://buildclad.trone.studio)
+
+<a href="https://buildclad.trone.studio"><img src="assets/buildclad.webp" alt="A cloud plan in BuildClad, with its monthly cost and checks" width="100%"></a>
+
+A visual planner for cloud systems and office networks. Draw a design and see what it costs each month, what would fail and how many users it can carry. [Details](https://ifsvivek.in/work/buildclad)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://thecroot.com"><img src="assets/croot.webp" alt="Croot" width="100%"></a><br>
+      <a href="https://thecroot.com"><b>Croot</b></a> &nbsp;·&nbsp; <a href="https://ifsvivek.in/work/croot">Details</a><br>
+      Hiring platform for companies in India, from the first request to day one. Built with a team.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://mentibuddy.com"><img src="assets/mentibuddy.webp" alt="MentiBuddy" width="100%"></a><br>
+      <a href="https://mentibuddy.com"><b>MentiBuddy</b></a> &nbsp;·&nbsp; <a href="https://ifsvivek.in/work/mentibuddy">Details</a><br>
+      AI mock interviews, resume scoring and college placements. Built with a team, in a test phase before launch.
+    </td>
+  </tr>
+</table>
+
 ## Featured projects
 
-### [NOCTURNE](https://nocturne.ifsvivek.in)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nocturne.ifsvivek.in"><img src="assets/nocturne.webp" alt="NOCTURNE" width="100%"></a><br>
+      <a href="https://nocturne.ifsvivek.in"><b>NOCTURNE</b></a> &nbsp;·&nbsp; <a href="https://ifsvivek.in/work/nocturne">Details</a><br>
+      A native media center in Rust, with a desktop app and a headless server.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://aether.ifsvivek.in"><img src="assets/aether.webp" alt="Aether" width="100%"></a><br>
+      <a href="https://aether.ifsvivek.in"><b>Aether</b></a> &nbsp;·&nbsp; <a href="https://ifsvivek.in/work/aether">Details</a><br>
+      A co-op action roguelike in Rust and Bevy, for parties of up to five. In a private test.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://2048.ifsvivek.in"><img src="assets/2048-lab.webp" alt="2048 Lab" width="100%"></a><br>
+      <a href="https://2048.ifsvivek.in"><b>2048 Lab</b></a> &nbsp;·&nbsp; <a href="https://ifsvivek.in/work/2048-lab">Details</a><br>
+      A 2048 platform for people and AI agents, with matching engines in nine languages.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ifsvivek.in/work/shieldlm"><img src="assets/shieldlm.webp" alt="ShieldLM" width="100%"></a><br>
+      <a href="https://ifsvivek.in/work/shieldlm"><b>ShieldLM</b></a> &nbsp;·&nbsp; <a href="https://ifsvivek.in/work/shieldlm">Details</a><br>
+      A security gateway for LLM traffic: catches personal data, secrets and prompt injection.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ifsvivek.in/work/earshot"><img src="assets/earshot.webp" alt="Earshot" width="100%"></a><br>
+      <a href="https://ifsvivek.in/work/earshot"><b>Earshot</b></a> &nbsp;·&nbsp; <a href="https://ifsvivek.in/work/earshot">Details</a><br>
+      Offline speech-to-text for Android. Audio never leaves the phone unless you share it.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ifsvivek.in/work/krila-crm"><img src="assets/krila-crm.webp" alt="Krila CRM" width="100%"></a><br>
+      <a href="https://ifsvivek.in/work/krila-crm"><b>Krila CRM</b></a> &nbsp;·&nbsp; <a href="https://ifsvivek.in/work/krila-crm">Details</a><br>
+      A CRM for a Bangalore property brokerage, from leads and viewings to deals. Currently a demo.
+    </td>
+  </tr>
+</table>
 
-<a href="https://nocturne.ifsvivek.in"><img src="assets/nocturne.webp" alt="NOCTURNE: Your media. Your night." width="640"></a>
-
-A native media center written in Rust. It brings local folders and Jellyfin servers together in one library. [Source](https://github.com/ifsvivek/nocturne)
-
-### [Aether](https://aether.ifsvivek.in)
-
-<a href="https://aether.ifsvivek.in"><img src="assets/aether.webp" alt="Aether: Wild Rifts, and a warm little town" width="640"></a>
-
-A low-poly dungeon crawler for Windows and Linux, played alone or with up to four friends. Built with Rust and Bevy, and still in development.
-
-### [2048 Lab](https://github.com/ifsvivek/2048-lab)
-
-<a href="https://github.com/ifsvivek/2048-lab"><img src="assets/2048-lab.webp" alt="2048 Lab" width="640"></a>
-
-A research and benchmarking platform for 2048 AIs, with engines in TypeScript, Rust, Go and Python.
-
-### More projects
+## More projects
 
 | Project | What it is |
 | --- | --- |
@@ -49,12 +93,14 @@ A research and benchmarking platform for 2048 AIs, with engines in TypeScript, R
 | [VQA](https://github.com/ifsvivek/VQA) | Visual question answering |
 | [PEP](https://github.com/ifsvivek/PEP) | Personalized education platform |
 
+[See all 46 projects on my portfolio](https://ifsvivek.in/work)
+
 ## Tools I use
 
 | Area | Tools |
 | --- | --- |
-| Frontend | Svelte, Tailwind CSS |
-| Backend | Node.js, Python, Rust |
+| Frontend | Svelte, Tailwind CSS, Jetpack Compose |
+| Backend | TypeScript, Node.js, Python, Rust |
 | AI and ML | PyTorch, TensorFlow, LangChain |
 | Infrastructure | Cloudflare, Docker, PostgreSQL |
 
