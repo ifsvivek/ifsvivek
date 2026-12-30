@@ -74,9 +74,9 @@ A visual planner for cloud systems and office networks. Draw a design and see wh
       Offline speech-to-text for Android. Audio never leaves the phone unless you share it.
     </td>
     <td width="50%" valign="top">
-      <a href="https://ifsvivek.in/work/krila-crm"><img src="assets/krila-crm.webp" alt="Krila CRM" width="100%"></a><br>
-      <a href="https://ifsvivek.in/work/krila-crm"><b>Krila CRM</b></a> &nbsp;·&nbsp; <a href="https://ifsvivek.in/work/krila-crm">Details</a><br>
-      A CRM for a Bangalore property brokerage, from leads and viewings to deals. Currently a demo.
+      <a href="https://ifsvivek.in/work/krila"><img src="assets/krila.webp" alt="Krila" width="100%"></a><br>
+      <a href="https://ifsvivek.in/work/krila"><b>Krila</b></a> &nbsp;·&nbsp; <a href="https://ifsvivek.in/work/krila">Details</a><br>
+      A website for a Bangalore property brokerage. Built with a team, not launched yet.
     </td>
   </tr>
 </table>
